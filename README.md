@@ -5,7 +5,7 @@
 ![Banner](banner.png)
 <div align="center">
 
-  [![THM](https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=&color=c92233&logoColor=white&labelColor=&style=for-the-badge)](https://tryhackme.com/p/0scarAl) [![![LinkedIn]](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge)]() [![Gmail](https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=2e8be8&logoColor=white&labelColor=&style=for-the-badge)](mailto:oscaral.lara@gmail.com) [![Instagram](https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=554ccf&logoColor=white&labelColor=&style=for-the-badge)]() [![WEBSITE](https://img.shields.io/static/v1?message=WEBSITE&logo=githubpages&label=&color=2563eb&style=for-the-badge)]()
+  [![THM](https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=&color=c92233&logoColor=white&labelColor=&style=for-the-badge)](https://tryhackme.com/p/0scarAl) [![![LinkedIn]](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge)]() [![Gmail](https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=2e8be8&logoColor=white&labelColor=&style=for-the-badge)](mailto:oscaral.lara@gmail.com) [![Instagram](https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=554ccf&logoColor=white&labelColor=&style=for-the-badge)]() [![WEBSITE](https://img.shields.io/static/v1?message=WEBSITE&logo=githubpages&label=&color=2563eb&style=for-the-badge)](https://os-devsec.github.io/)
 </div>
 
 ---
